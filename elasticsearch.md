@@ -18,3 +18,9 @@ systemctl start|stop|status elasticsearch
 
 各种权限问题。
 
+还不行/etc/profile：export ES_JAVA_OPTS="-Xmx512m -Xms512m"
+；然后source /etc/profile
+
+还不行：~/.bashrc
+export ES_JAVA_OPTS="-Xmx512m -Xms512m"
+
