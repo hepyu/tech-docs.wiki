@@ -61,5 +61,5 @@ autostart=true
 autorestart=true
 startsecs=3
 
-stdout_logfile=/data/coohua/logs/redis-cluster-test/redis-7001.stdout.log
-stderr_logfile=/data/coohua/logs/redis-cluster-test/redis-7001.stderr.log
+stdout_logfile=/data/xx/logs/redis-cluster-test/redis-7001.stdout.log
+stderr_logfile=/data/xx/logs/redis-cluster-test/redis-7001.stderr.log
