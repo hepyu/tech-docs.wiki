@@ -30,6 +30,11 @@ systemctl start|stop|status elasticsearch
 
 http://ip:9200/_cluster/health
 
+## 2.查看所有分片情况
+
+http://ip:9200/_cat/shards
+
+
 # (QA).各种问题：
 
 ## QA1.es-head出现yellow情况。
