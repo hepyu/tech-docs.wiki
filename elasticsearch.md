@@ -24,3 +24,17 @@ systemctl start|stop|status elasticsearch
 还不行：~/.bashrc
 ；export ES_JAVA_OPTS="-Xmx512m -Xms512m"
 
+# (2).命令
+
+## 1.查看集群健康情况
+
+http://ip:9200/_cluster/health
+
+# (QA).各种问题：
+
+## QA1.es-head出现yellow情况。
+
+http://ip:9200/_cluster/health查看集群健康情况。
+
+{"cluster_name":"CollectorDBCluster","status":"yellow","timed_out":false,"number_of_nodes":1,"number_of_data_nodes":1,"active_primary_shards":37,"active_shards":37,"relocating_shards":0,"initializing_shards":0,**"unassigned_shards":5**,"delayed_unassigned_shards":0,"number_of_pending_tasks":0,"number_of_in_flight_fetch":0,"task_max_waiting_in_queue_millis":0,"active_shards_percent_as_number":88.09523809523809}
+
