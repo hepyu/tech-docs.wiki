@@ -88,3 +88,9 @@ grep -Ilr 3306 ./ | xargs -n1 -- sed -i 's/\?/\?allowNativePasswords=true\&/g'
 ## 13.查看rpm安装的软件
 
 yum list installed
+
+## 14.
+
+ulimit -Sn 查看的是软限制
+
+ulimit -Hn 查看的是硬限制
