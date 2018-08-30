@@ -94,3 +94,9 @@ yum list installed
 ulimit -Sn 查看的是软限制
 
 ulimit -Hn 查看的是硬限制
+
+## 15.rpm安裝到指定目录
+
+rpm -ivh --prefix=/java  xx.rpm
+
+/java是指定目录
