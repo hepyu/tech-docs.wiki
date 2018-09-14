@@ -100,3 +100,7 @@ ulimit -Hn 查看的是硬限制
 rpm -ivh --prefix=/java  xx.rpm
 
 /java是指定目录
+
+## 16.rpm查看是否可以用--prefix重新定位：
+
+ rpm -qpi rabbitmq-server-3.7.7-1.el7.noarch.rpm 
