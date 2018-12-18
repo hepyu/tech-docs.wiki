@@ -108,3 +108,7 @@ rpm -ivh --prefix=/java  xx.rpm
 ## 16.rpm查看是否可以用--prefix重新定位：
 
  rpm -qpi rabbitmq-server-3.7.7-1.el7.noarch.rpm 
+
+## 17.批量删除进程
+
+kill -9 `ps -ef |grep xxx|awk '{print $2}' ` 
