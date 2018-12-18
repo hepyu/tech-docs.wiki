@@ -41,6 +41,10 @@ ssh -v -p3306 10.102.0.27
 
 ## 9.vi后字符串替换
 
+主要用这个：
+:%s/str1/str2/g（等同于 :g/str1/s//str2/g） 替换每一行中所有str1为str2
+
+
 :s/str1/str2/ 替换当前行第一个str1为str2
 
 :s/str1/str2/g 替换当前行所有str1为str2
